@@ -7,8 +7,22 @@ draft = false
 [run.environment]
 id = "fabro-dev"
 
+[run.checkpoint]
+skip_git_hooks = true
+
+# Only workflows declaring their own scopes receive a GitHub tool token.
+[run.integrations.github]
+permissions = {}
+additional_repositories = []
+
 [environments.fabro-dev]
 provider = "daytona"
+
+# GitHub's shared US Git/API ranges, not a repository-level boundary.
+# Review against https://api.github.com/meta before changing regions.
+[environments.fabro-dev.network]
+mode = "cidr_allow_list"
+allow = ["140.82.112.0/20", "192.30.252.0/22", "143.55.64.0/20"]
 
 [environments.fabro-dev.image]
 dockerfile = { path = "Dockerfile" }

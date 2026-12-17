@@ -1,0 +1,5 @@
+# Changes to the factory's authority need owner review.
+/.github/ @dbravender
+/.fabro/ @dbravender
+/lib/apps/fabro-server/ @dbravender
+/lib/foundation/fabro-config/ @dbravender

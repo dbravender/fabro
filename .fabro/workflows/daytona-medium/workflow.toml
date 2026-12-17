@@ -8,3 +8,10 @@ id = "daytona-medium"
 
 [environments.daytona-medium]
 provider = "daytona"
+
+[environments.daytona-medium.network]
+mode = "cidr_allow_list"
+allow = ["140.82.112.0/20", "192.30.252.0/22", "143.55.64.0/20"]
+
+[environments.daytona-medium.lifecycle]
+auto_stop = "30m"

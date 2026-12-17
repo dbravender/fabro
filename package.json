@@ -1,4 +1,9 @@
 {
   "private": true,
-  "workspaces": ["apps/*", "lib/packages/*"]
+  "workspaces": ["apps/*", "lib/packages/*"],
+  "overrides": {
+    "@assistant-ui/core": "0.2.2",
+    "@assistant-ui/store": "0.2.10",
+    "@assistant-ui/tap": "0.5.11"
+  }
 }
